@@ -1,6 +1,6 @@
 # YOLO Robustness Under Image Corruptions
 
-Final project for CMSC 426 (Computer Vision).
+Final project for CMSC 426.
 
 We take a pretrained YOLOv8n detector and check how its detections change
 when input images are corrupted in different ways: blur, low brightness,
